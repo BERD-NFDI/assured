@@ -77,7 +77,7 @@ hidden = "ASSURED is modular and tailored to your role. Core modules are mandato
 
 [[accordion]]
 visible = "How can I enroll in a module?"
-hidden = """Self-enrollment is not yet available. You will be enrolled in courses defined by your institution. For additional modules, contact <a href="mailto:info@assured-training.org">info@assured-training.org</a>."""
+hidden = """Self-enrollment is planned for 2027. Until then, please contact us at <a href="mailto:info@assured-training.org">info@assured-training.org</a> to enroll in a module."""
 
 [[accordion]]
 visible = "How long does it take to complete a module?"
