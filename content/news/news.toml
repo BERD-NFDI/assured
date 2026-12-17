@@ -1,4 +1,7 @@
 [[news]]
+[[accordion]]
+visible = "Meet Dr. Vanessa González Ribao"
+hidden = "
 title = "Meet Dr. Vanessa González Ribao"
 anews = ''' 
 
@@ -34,7 +37,7 @@ That is the contribution Vanessa is making to ASSURED: helping researchers under
 date = "15 Oct, 2026"
 by = "Assured Training"
 pin = "true"
-originalurl = "https://assured-training.org/news/"
+originalurl = "https://assured-training.org/news/""
 
 
 [[news]]
