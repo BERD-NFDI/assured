@@ -1,4 +1,43 @@
 [[news]]
+title = "ASSURED in 2026: A Year of Building Safe People"
+anews = ''' 
+
+What a year it has been. In 2026, ASSURED went from a plan on paper to training that researchers are using to get access to sensitive data. We completed the modules for the Safe Researcher pathway and it has been adopted at the GESIS Secure Data Center. We ran workshops in Zagreb and Cologne, launched an international working group on AI in Trusted Research Environments (TREs), implemented the data protection module for GHGA staff, and started building training for the staff who run TREs.
+As the year draws to a close, we want to look back at what we achieved together and thank everyone who made it possible.
+
+**The Safe Researcher pathway is complete**
+Our biggest milestone this year: every core module in the Safe Researcher pathway is finished. Professionals from Research Data Centres (RDCs) tested the first modules, and their feedback sharpened the examples.The pathway is now being adopted at the GESIS Secure Data Center: Researchers that apply for access to its data, must complete the Safe Researcher Pathway. 
+We also moved closer to certification that works across centres. With IAM4NFDI, we are planning on linking our platform to an authentication and authorisation infrastructure, so any participating RDC can check a researcher’s training status when they apply.
+
+**Workshops in Zagreb and Cologne**
+In February,  we led a workshop on ASSURED and statistical disclosure control at the International Digital Curation Conference (IDCC) in Zagreb. Researchers, data curators and data access professionals worked through how sensitive results can reveal information, and how statistical disclosure control keeps outputs safe. The lively discussions showed how much appetite there is for practical training in this area.
+In September, we hosted a workshop on “AI in RDCs and TREs”, bringing together professionals from Germany, the UK and Canada in Cologne. On day one, experts spoke on privacy risk, output controls for AI such as RELEASE-AI and SACRO-ML, and limits on AI in data use agreements. On day two, a World Café turned those ideas into proposals on technical skills, AI risk, and governance.
+
+**A new AI working group**
+The Cologne workshop did not end when everyone went home. Out of it came an international AI working group, which we launched this autumn. Its aim is to change the default answer to AI on sensitive data from “no” to “yes, safely”. Three task groups are already at work:
+•	a writing group, drafting guidelines and practical guidance for TRE staff;
+•	a training group, developing short modules on AI risks for the ASSURED platform;
+•	a funding group, preparing a proposal to keep the network going.
+
+**The TRE staff pathway is under way**
+Safe People aren’t only researchers. The staff who prepare data, manage users and check outputs deserve training and recognition too. This year we mapped the competencies these roles need, drawing on the Safe Data Access Professionals (SDAP) Competency Framework. We have now started work on the TRE staff pathway modules, covering topics such as input and output disclosure control, user management and data preparation. Our work developing training for staff working for GHGA on data protection has proven to be a valuable contribution in understanding how best to design training for data professionals.
+Thank you, and on to 2027
+
+None of this would have happened without our partners in BERD@NFDI, GHGA and KonsortSWD, the RDC colleagues who tested our modules, and everyone who joined us in Zagreb and Cologne. Thank you.
+
+Next year we plan to take ASSURED on the road. In 2027 we are planning events to connect with more RDCs and TREs across Germany to formally launch the Safe Researcher pathway and to gather ideas for the staff pathway. We will also complete and test the TRE staff modules and start the development of the AAI that we will ultimately connect our platform to.
+Want to be part of it? Whether you are a researcher working with sensitive data, an RDC professional managing access to it, or simply interested in safe data access in the age of AI, we would love to connect! Explore assured-training.org or write to info@assured-training.org. Here’s to more safe research by safe people in 2027!
+
+
+'''
+date = "18 Dec, 2026"
+by = "Assured Training"
+pin = "true"
+originalurl = "https://assured-training.org/news/"
+
+
+
+[[news]]
 title = "Meet Dr. Vanessa González Ribao"
 anews = ''' 
 
