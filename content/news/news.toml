@@ -75,7 +75,6 @@ That is the contribution Vanessa is making to ASSURED: helping researchers under
 
 '''
 date = "15 Oct, 2026"
-by = "Assured Training"
 pin = "true"
 originalurl = "https://assured-training.org/news/"
 
@@ -101,7 +100,6 @@ From here, we are developing plans to keep up the discussions in our community a
 
 '''
 date = "17 Sep, 2026"
-by = "Assured Training"
 pin = "true"
 originalurl = "https://www.linkedin.com/feed/update/urn:li:activity:7506277838493368320?lipi=urn%3Ali%3Apage%3Ad_flagship3_messaging_conversation_detail%3BiyhaiT0uQNyzhraPDTzFDg%3D%3D"
 source = "linkedin"
@@ -167,7 +165,7 @@ Read more about CESSDA at [cessda.eu](https://www.cessda.eu/), or explore ASSURE
 
 '''
 date = "10 Aug, 2026"
-by = "Assured Training"
+
 pin = "true"
 originalurl = "https://www.linkedin.com/posts/assured-training_cessda-assured-datagovernance-activity-7490714109970378753-o3jE?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFywn1ABrcxUoRYg8sgoo4kOk3TiqfnxRNI"
 source = "linkedin"
@@ -200,7 +198,7 @@ Looking ahead, Frederic is particularly interested in seeing the training adopte
 
 '''
 date = "14 May, 2026"
-by = "Assured Training"
+
 pin = "true"
 originalurl = "https://assured-training.org/news/"
 
@@ -231,7 +229,7 @@ Elevate your professional standards. Secure your spot and become more confident 
 
 '''
 date = " "
-by = "Assured Training"
+
 pin = "true"
 originalurl = "https://www.linkedin.com/posts/assured-training_datacuration-dataprivacy-idcc2026-activity-7404472272432074753-NmkC?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAosE2UB7Kj5Pe5Nb1W72SuczXcY5RyuE8M"
 source = "linkedin"
@@ -268,7 +266,7 @@ Ready to shape the future of secure social science research?
 Learn more and apply here: https://lnkd.in/ejpuSYnv
 '''
 date = " "
-by = "Assured Training"
+
 pin = "true"
 originalurl = "https://www.linkedin.com/posts/assured-training_datagovernance-openscience-researchjobs-activity-7386340308332171266-quuP?utm_source=share&utm_medium=member_desktop&rcm=ACoAADxrZGwB5ESC6hEubnIuDfWq1FtzkujA134"
 source = "linkedin"
@@ -278,7 +276,7 @@ source = "linkedin"
 title = "We are recruiting!"
 anews = "We are currently looking for someone to join the ASSURED team for 3 years to develop and deliver training to researchers and data professionals working with sensitive data. We're an international team, spread across multiple sites, although this role sits within the Secure Data Center at GESIS Cologne. If you want to work in a small but dynamic team and play your part in the exciting development work here at ASSURED and GESIS, then please get in touch!"
 date = " "
-by = "Assured Training"
+
 pin = "true"
 originalurl = "https://www.linkedin.com/posts/assured-training_research-associate-in-trusted-research-environments-activity-7386091411781238784-AKdM?utm_source=share&utm_medium=member_desktop&rcm=ACoAADxrZGwB5ESC6hEubnIuDfWq1FtzkujA134"
 source = "linkedin"
@@ -287,7 +285,7 @@ source = "linkedin"
 title = "The ASSURED team had an amazing time at the #EOSCSymposium2024 in Berlin! We spent three days discus"
 anews = "The ASSURED team had an amazing time at the #EOSCSymposium2024 in Berlin! We spent three days discussing FAIR sensitive data and training opportunities. Presenting our poster was a highlight. Let´s foster FAIRness and trust in research and researchers. #OpenScience #FAIRData #SensitiveData #SafeP..."
 date = "2025-08-18"
-by = "Assured Training"
+
 pin = "true"
 originalurl = "https://www.linkedin.com/feed/update/urn:li:activity:7255138012093628416"
 source = "linkedin"
