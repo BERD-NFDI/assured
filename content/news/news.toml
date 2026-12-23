@@ -37,7 +37,7 @@ Want to be part of it? Whether you are a researcher working with sensitive data,
 '''
 date = "18 Dec, 2026"
 pin = "true"
-originalurl = "https://assured-training.org/news/"
+originalurl = "/news/"
 
 
 
@@ -76,7 +76,7 @@ That is the contribution Vanessa is making to ASSURED: helping researchers under
 '''
 date = "15 Oct, 2026"
 pin = "true"
-originalurl = "https://assured-training.org/news/"
+originalurl = "/news/"
 
 
 [[news]]
@@ -200,7 +200,7 @@ Looking ahead, Frederic is particularly interested in seeing the training adopte
 date = "14 May, 2026"
 
 pin = "true"
-originalurl = "https://assured-training.org/news/"
+originalurl = "/news/"
 
 
 [[news]]
@@ -223,7 +223,7 @@ This training is important for:
 
 Elevate your professional standards. Secure your spot and become more confident in working with sensitive data.
 
-👉 Register Today for the Workshop at IDCC 2026: https://t1p.de/8ltfu
+👉 Register Today for the Workshop at IDCC 2026: [https://t1p.de/8ltfu](https://t1p.de/8ltfu)
 
 
 
@@ -238,7 +238,7 @@ source = "linkedin"
 [[news]]
 title = "We're hiring a Research Associate!🚀"
 anews = '''
-Learn more and apply here: https://lnkd.in/ejpuSYnv
+Learn more and apply here: [https://lnkd.in/ejpuSYnv](https://lnkd.in/ejpuSYnv)
 
 Are you passionate about the intersection of FAIR data, open science, and researcher education? Join the Data Services for the Social Sciences department, where you'll play a vital role in ensuring safe, reproducible research.
 
@@ -263,7 +263,7 @@ We offer an international, interdisciplinary environment with flexible working h
 
 Ready to shape the future of secure social science research?
 
-Learn more and apply here: https://lnkd.in/ejpuSYnv
+Learn more and apply here: [https://lnkd.in/ejpuSYnv](https://lnkd.in/ejpuSYnv)
 '''
 date = " "
 
@@ -284,7 +284,7 @@ source = "linkedin"
 [[news]]
 title = "The ASSURED team had an amazing time at the #EOSCSymposium2024 in Berlin! We spent three days discus"
 anews = "The ASSURED team had an amazing time at the #EOSCSymposium2024 in Berlin! We spent three days discussing FAIR sensitive data and training opportunities. Presenting our poster was a highlight. Let´s foster FAIRness and trust in research and researchers. #OpenScience #FAIRData #SensitiveData #SafeP..."
-date = "2025-08-18"
+date = "18 Aug, 2025"
 
 pin = "true"
 originalurl = "https://www.linkedin.com/feed/update/urn:li:activity:7255138012093628416"

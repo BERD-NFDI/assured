@@ -1,3 +1,24 @@
+<style>
+.news-item { border: 1px solid #e5e7eb; border-radius: 6px; margin-bottom: 1rem; }
+.news-item summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.25rem 2rem; cursor: pointer; list-style: none; border-radius: 6px; }
+.news-item summary::-webkit-details-marker { display: none; }
+.news-item summary:hover { background: rgba(0, 0, 0, .03); }
+.news-item summary:focus-visible { outline: 3px solid #207c7e; outline-offset: 2px; }
+.news-item summary::after { content: "+"; flex: none; font-size: 35px; line-height: 1; font-weight: 600; transition: transform .8s ease; }
+.news-item[open]:not(.closing) summary::after { transform: rotate(135deg); }
+.news-meta { display: block; font-size: 1.1rem; line-height: 1.4; color: #4b5563; }
+.news-meta span + span::before { content: " | "; }
+.news-title { display: block; font-size: 1.25rem; line-height: 1.4; font-weight: 600; overflow-wrap: anywhere; }
+.news-panel { overflow: hidden; }
+.news-body { padding: 0 2rem 2rem; }
+@media (max-width: 640px) {
+  .news-item summary { padding: 1rem 1.25rem; gap: 1rem; }
+  .news-body { padding: 0 1.25rem 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .news-item summary::after { transition: none; }
+}
+</style>
 <div class="flex flex-wrap {% if color %}text-{{color}}{% endif %} {% if bg %}bg-{{bg}}{% endif %} relative">
     {% if title %}
     <h3 class="uppercase text-sm block font-bold mb-12 w-full">{{title}}</h3>
@@ -8,36 +29,67 @@
         {%- for news in data.news %}
         {% if news.skip_feed %}
         {% else %}
-        <div class="p-8 border rounded-md mb-8 {% if news_bg %}bg-{{news_bg}}{% else %}bg-white{% endif %}">
-            <!-- Header -->
-            <div class="text-sm mb-6 flex justify-between items-center">
-                <div>
-                    {% if news.by %}<span class="font-bold mr-2">{{news.by}}</span>{% endif %}
-                    {% if news.date %}<span>{{news.date}}</span>{% endif %}
+        <details class="news-item {% if news_bg %}bg-{{news_bg}}{% else %}bg-white{% endif %}">
+            <!-- Always visible: author, date, source, title -->
+            <summary>
+                <span>
+                    {% if news.by or news.date or news.source %}
+                    <span class="news-meta">
+                        {% if news.by %}<span class="font-bold">{{news.by}}</span>{% endif %}
+                        {% if news.date and news.date | trim != "" %}<span>{{news.date}}</span>{% endif %}
+                        {% if news.source %}<span>Source: {{news.source}}</span>{% endif %}
+                    </span>
+                    {% endif %}
+                    <span class="news-title">{% if news.title %}{{news.title}}{% else %}News{% endif %}</span>
+                </span>
+            </summary>
+
+            <!-- Expandable: content and link -->
+            <div class="news-panel">
+                <div class="news-body">
+                    <div class="text-base leading-relaxed text-gray-800">
+                        {{news.anews | markdown | safe }}
+                    </div>
+                    {% if news.originalurl and news.originalurl != "/news/" %}
+                    <div class="mt-4 text-sm">
+                        <a href="{{news.originalurl}}" target="_blank" class="text-blue-600 hover:underline">View original post →</a>
+                    </div>
+                    {% endif %}
                 </div>
-                {% if news.source %}
-                <div class="text-gray-500 italic text-xs">Source: {{news.source}}</div>
-                {% endif %}
             </div>
-
-            <!-- Title -->
-            {% if news.title %}
-            <div class="text-lg font-semibold mb-4">{{news.title}}</div>
-            {% endif %}
-
-            <!-- Content -->
-            <div class="text-base leading-relaxed text-gray-800">
-                {{news.anews | markdown | safe }}
-            </div>
-
-            <!-- Footer -->
-            {% if news.originalurl %}
-            <div class="mt-4 text-sm">
-                <a href="{{news.originalurl}}" target="_blank" class="text-blue-600 hover:underline">View original post →</a>
-            </div>
-            {% endif %}
-        </div>
+        </details>
         {% endif %}
         {% endfor %}
     </div>
 </div>
+
+<script>
+document.querySelectorAll(".news-item").forEach((item) => {
+    const panel = item.querySelector(".news-panel");
+    let animation;
+
+    item.querySelector("summary").addEventListener("click", (event) => {
+        // No animation if the visitor prefers reduced motion
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        event.preventDefault();
+
+        const opening = !item.open || item.classList.contains("closing");
+        const from = item.open ? panel.offsetHeight : 0;
+        if (animation) animation.cancel();
+
+        item.open = true;
+        item.classList.toggle("closing", !opening);
+        const to = opening ? panel.offsetHeight : 0;
+
+        animation = panel.animate(
+            { height: [from + "px", to + "px"] },
+            { duration: 500, easing: "linear", fill: "forwards" }
+        );
+        animation.onfinish = () => {
+            if (!opening) item.open = false;
+            item.classList.remove("closing");
+            animation.cancel();
+        };
+    });
+});
+</script>
